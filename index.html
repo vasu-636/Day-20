@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="header-showcase">
+        <nav class="navbar">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix Logo"
+                class="logo">
+            <div class="nav-buttons">
+                <select class="language-select">
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                </select>
+                <button class="btn btn-primary sign-in">Sign In</button>
+            </div>
+        </nav>
+
+        <div class="showcase-content">
+            <h1>Unlimited movies, TV shows and more</h1>
+            <h3>Watch anywhere. Cancel anytime.</h3>
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+            <div class="email-form">
+                <input type="email" placeholder="Email address" class="email-input">
+                <button class="btn btn-lg get-started">Get Started <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trending Now Section -->
+    <section class="trending-section">
+        <div class="trending-container">
+            <h2>Trending Now</h2>
+            <div class="trending-controls">
+                <select class="trending-select">
+                    <option value="india">India</option>
+                    <option value="global">Global</option>
+                </select>
+                <select class="trending-select">
+                    <option value="movies">Movies</option>
+                    <option value="tv">TV Shows</option>
+                </select>
+            </div>
+
+            <div class="slider-container">
+                <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="trending-slider">
+                    <!-- Movie Cards -->
+                    <div class="movie-card"><img src="https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg"
+                            alt="Stranger Things"><span class="top-badge">1</span></div>
+                    <div class="movie-card"><img src="https://image.tmdb.org/t/p/w1280/36xXlhEpQqVVPuiZhfoQuaY4OlA.jpg"
+                            alt="Wednesday"><span class="top-badge">2</span></div>
+                    <div class="movie-card"><img src="https://image.tmdb.org/t/p/w500/cZ0d3rtvXPVvuiX22sP79K3Hmjz.jpg"
+                            alt="The Witcher"><span class="top-badge">3</span></div>
+                    <div class="movie-card"><img
+                            src="https://dnm.nflximg.net/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABXb5isLW0ysHm4fsoZOZRmi1MoTw4L4YKK0oGP-hAi8ZPQZcrwlSz-Mh_IbyHKr7QPJuM3DGiMqnGyanyhWqW_rYaIkx4h-gafVM.jpg?r=609"
+                            alt="Squid Game"><span class="top-badge">4</span></div>
+                    <div class="movie-card"><img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg"
+                            alt="Money Heist"><span class="top-badge">5</span></div>
+                    <div class="movie-card"><img src="https://image.tmdb.org/t/p/w500/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg"
+                            alt="Dark"><span class="top-badge">6</span></div>
+                    <div class="movie-card"><img src="https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg"
+                            alt="Breaking Bad"><span class="top-badge">7</span></div>
+                    <div class="movie-card"><img
+                            src="https://resizing.flixster.com/aX9Yz5sNV2WpBA5CoENzIl9RbTM=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vUlRUVjI2NTU1OS53ZWJw"
+                            alt="The Crown"><span class="top-badge">8</span></div>
+                    <div class="movie-card"><img src="https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg"
+                            alt="Peaky Blinders"><span class="top-badge">9</span></div>
+                    <div class="movie-card"><img
+                            src="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11993086_b_v13_ag.jpg"
+                            alt="Narcos"><span class="top-badge">10</span></div>
+                </div>
+                <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature 1 -->
+    <section class="feature-section">
+        <div class="container">
+            <div class="feature-text">
+                <h2>Enjoy on your TV</h2>
+                <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+            </div>
+            <div class="feature-image">
+                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="TV">
+                <div class="video-tv">
+                    <video autoplay playsinline muted loop>
+                        <source
+                            src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/video-tv-in-0819.m4v"
+                            type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature 2 -->
+    <section class="feature-section grey-bg">
+        <div class="container reverse">
+            <div class="feature-image">
+                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg"
+                    alt="Mobile">
+                <div class="download-card">
+                    <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/boxshot.png"
+                        alt="Stranger Things" class="boxshot">
+                    <div class="download-text">
+                        <div class="title">Stranger Things</div>
+                        <div class="status">Downloading...</div>
+                    </div>
+                    <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/download-icon.gif"
+                        alt="Download" class="download-icon">
+                </div>
+            </div>
+            <div class="feature-text">
+                <h2>Download your shows to watch offline</h2>
+                <p>Save your favourites easily and always have something to watch.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <ul class="accordion">
+            <li>
+                <button class="accordion-header">
+                    What is Netflix? <i class="fas fa-plus"></i>
+                </button>
+                <div class="accordion-body">
+                    <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies,
+                        anime, documentaries and more – on thousands of internet-connected devices.</p>
+                    <p>You can watch as much as you want, whenever you want, without a single ad – all for one low
+                        monthly price. There's always something new to discover, and new TV shows and movies are added
+                        every week!</p>
+                </div>
+            </li>
+            <li>
+                <button class="accordion-header">
+                    How much does Netflix cost? <i class="fas fa-plus"></i>
+                </button>
+                <div class="accordion-body">
+                    <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one
+                        fixed monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p>
+                </div>
+            </li>
+            <li>
+                <button class="accordion-header">
+                    Where can I watch? <i class="fas fa-plus"></i>
+                </button>
+                <div class="accordion-body">
+                    <p>Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at
+                        netflix.com from your personal computer or on any internet-connected device that offers the
+                        Netflix app, including smart TVs, smartphones, tablets, streaming media players and game
+                        consoles.</p>
+                </div>
+            </li>
+            <li>
+                <button class="accordion-header">
+                    How do I cancel? <i class="fas fa-plus"></i>
+                </button>
+                <div class="accordion-body">
+                    <p>Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel
+                        your account online in two clicks. There are no cancellation fees – start or stop your account
+                        anytime.</p>
+                </div>
+            </li>
+        </ul>
+
+        <div class="faq-email">
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+            <div class="email-form">
+                <input type="email" placeholder="Email address" class="email-input">
+                <button class="btn btn-lg get-started">Get Started <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Questions? Call 000-800-919-1694</p>
+        <div class="footer-cols">
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Speed Test</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Help Centre</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+                <li><a href="#">Legal Notices</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Account</a></li>
+                <li><a href="#">Ways to Watch</a></li>
+                <li><a href="#">Corporate Information</a></li>
+                <li><a href="#">Only on Netflix</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Media Centre</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        <select class="language-select">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी</option>
+        </select>
+        <p class="netflix-india">Netflix India</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
